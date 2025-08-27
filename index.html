@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaquerries.css">
+</head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">Titobioluwa Odulana</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Titobioluwa Odulana</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section id="profile">
+        <div class="section_pic-container">
+            <img src="./assets/PORT3.png" alt="Titobioluwa Odulana profile picture" class="profile-pic">
+        </div>
+        <div class="section_text">
+            <p class="section_text_p1">Hello, I'm</p>
+            <h1 class="title">Titobioluwa Odulana</h1>
+            <p class="section_text_p2">Software Developer, Content Writer, and Aspiring Cyber Security Specialist</p>
+            <div class="btn-container">
+                <a href="./assets/CV.docx" download class="btn btn-color-2">Download CV</a>
+                <a href="#contact" class="btn btn-color-1">Contact Info</a>
+            </div>
+            <div id="socialscontainer">
+                <a href="https://www.linkedin.com/in/titobioluwa-odulana-760b1431a/" target="_blank" rel="noopener noreferrer" aria-label="Visit my LinkedIn profile">
+                    <img src="./assets/linkedin2.png" alt="My LinkedIn profile" class="icon">
+                </a>
+                <a href="https://github.com/BatTito" target="_blank" rel="noopener noreferrer" aria-label="Visit my GitHub profile">
+                    <img src="./assets/Github.png" alt="My GitHub profile" class="icon">
+                </a>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <p class="section_text_p1">Get to know more</p>
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="section_pic-container">
+                <img src="./assets/IMG_044212.jpg" alt="Titobioluwa Odulana in class" class="about-pic">
+            </div>
+            <div class="about-details-container">
+                <div class="about-container">
+                    <section class="details-section"></section>
+                    <div class="details-container">
+                                                <img src="./assets/experience icon.png" alt="Experience icon" class="icon">
+                        <h3>Experience</h3>
+                        <p>1+ years<br>Software and Web Development and Content Writing,Studying Cyber Security at NUTM</p>
+                        <img src="./assets/educationicon.png" alt="Education icon" class="icon">
+                        <h3>Education</h3>
+                        <p>High School: Chrisland High School, Ikeja, GCE/CIE: Divyy Sixth Form College,NUTM currently</p>
+                    </div>
+                    </section>
+                    <section class="text-section">
+                    <div class="text-container">
+                        <p>
+                            My passion for technology began in my final years at Chrisland High School, Ikeja, where I developed a strong interest in digital tools and their ability to solve real-world problems. I strengthened this foundation during my A Levels as an IT student, gaining practical skills in information systems, programming, and digital solutions.
+                            This journey matured at the Nigerian University of Technology and Management (NUTM), where I discovered my calling in cybersecurity. Through academic training and hands-on experiences, I developed the technical expertise and problem-solving mindset needed to protect digital infrastructures and address emerging cyber threats.
+                            Today, what started as curiosity has evolved into a focused career path in cybersecurity, combining technical proficiency with a passion for innovation and digital security.
+                        </p>
+                    </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+        <a href="#experience" aria-label="Navigate to experience section">
+            <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='#experience'"/>
+        </a>
+    </section>
+    <section id="experience">
+          <p class="section_text_p1">Explore My</p>
+          <h1 class="title">Experience</h1>
+          <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-containers">
+                    <h2 class="experience-sub-title">Software Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>HTML/CSS</h3>
+                                <p>Experienced</p>
+                              </div>
+                        </article>
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>Python and Git</h3>
+                                <p>Intermediate</p>
+                              </div>
+                        </article>
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>Java, JavaScript, Node JS and Express JS</h3>
+                                <p>Intermediate</p>
+                              </div>
+                        </article>
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>UI/UX</h3>
+                                <p>Experienced</p>
+                              </div>
+                        </article>
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>PostgreSQL</h3> <!-- fixed from Post SQL -->
+                                <p>Basic</p>
+                              </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+          </div>
+                <div class="details-containers">
+                    <h2 class="experience-sub-title">Cyber Security in Training</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>Network Fundamentals and Operating Systems</h3>
+                                <p>Experienced</p>
+                              </div>
+                        </article>
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>Penetration Testing, Cloud Security</h3> <!-- fixed from Penetration Training -->
+                                <p>Currently learning</p>
+                              </div>
+                        </article>
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>Secure Software Development</h3>
+                                <p>Basic</p>
+                              </div>
+                        </article>
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>Malware Analysis, Reverse Engineering and Cryptography</h3>
+                                <p>Currently learning</p>
+                              </div>
+                        </article>
+                        <article>
+                            <img src="./assets/check.png" alt="Experience icon" class="icon">
+                              <div>
+                                <h3>Advanced Scripting and Automation</h3>
+                                <p>Basic</p>
+                              </div>
+                        </article>
+                    </div>
+                </div>
+          <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='#projects'"/>
+    </section>
+    <section id="projects"> <!-- fixed capitalization (was Projects) -->
+       <p class="section_text_p1">Browse My Recent</p>
+       <h1 class="title">Projects</h1>
+       <div class="experience-details-container">
+        <div class="about-containers">
+        <div class="article-container">
+            <img src="./assets/Basic Games 2.1.jpeg" alt="Project-1" class="project-img"/>
+        </div>
+        <h2 class="experience-sub-title Project-title">Basic Game Projects</h2>
+        <div class="btn-container">
+            <button class="btn btn-color-2 Project-btn" onclick="location.href='https://github.com/BatTito?tab=overview&from=2025-06-01&to=2025-06-30'">
+              GitHub
+            </button>
+        </div>
+       </div>
+       <div class="experience-details-container">
+        <div class="article-container">
+            <img src="./assets/developement.jpeg" alt="Project-2" class="project-img"/> <!-- fixed alt -->
+        </div>
+        <h2 class="experience-sub-title Project-title">Development Projects</h2>
+        <div class="btn-container">
+            <button class="btn btn-color-2 Project-btn" onclick="location.href='https://github.com/BatTito?tab=overview&from=2025-06-01&to=2025-06-30'">
+              GitHub
+            </button>
+        </div>
+       </div>
+       <div class="experience-details-container">
+        <div class="article-container">
+            <img src="./assets/cyber cyber.jpeg" alt="Project-3" class="project-img"/> <!-- fixed alt -->
+        </div>
+        <h2 class="experience-sub-title Project-title">Cyber Security Projects</h2>
+        <div class="btn-container">
+            <button class="btn btn-color-2 Project-btn" onclick="location.href='https://github.com/BatTito?tab=overview&from=2025-06-01&to=2025-06-30'">
+              GitHub
+            </button>
+        </div>
+       </div>
+    </div>
+       <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='#contact'"/> <!-- fixed scroll (was projects) -->
+    </section>
+    <section id="contact">
+        <p class="section_text_p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+            <img src="./assets/emailnoir.png" alt="Email icon" class="icon-contact-icon email-icon"/>
+            <p><a href="mailto:emtodulana@gmail.com">emtodulana@gmail.com</a></p>
+            </div>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+            <img src="./assets/linkedin2.png" alt="LinkedIn icon" class="icon-contact-icon linkedin-icon"/>
+            <p><a href="https://www.linkedin.com/in/titobioluwa-odulana-760b1431a/">LinkedIn</a></p>
+            </div>
+        </div>>
+    </section>
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                        <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>    
+            </div>
+        </nav>
+        <p>Copyright &#169; 2025 Titobioluwa Odulana. All Rights Reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
